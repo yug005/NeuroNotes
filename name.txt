@@ -1,0 +1,6 @@
+Project name: NeuroNotes
+Tagline: A backend-first smart notes & tasks system with AI summaries.
+
+
+
+NeuroNotes is a backend-first application that manages notes and tasks and uses AI to summarize content
